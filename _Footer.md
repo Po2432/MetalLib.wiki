@@ -1,0 +1,1 @@
+[LİCENSE](https://github.com/Po2432/MetalLib/wiki/License) * [LİCENSE](https://github.com/Po2432/MetalLib/wiki/License) * [LİCENSE](https://github.com/Po2432/MetalLib/wiki/License)
